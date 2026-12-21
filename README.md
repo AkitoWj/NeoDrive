@@ -1,16 +1,17 @@
 # NeoDrive
 
+![NeoDrive](images/0_cover.jpg)
+
 給孩子玩的 3D 公路賽車遊戲。可以接方向盤，也可以只用鍵盤。單機遊玩，不用連網、沒有廣告、不用註冊。
 
 ## [下載遊戲（Windows）](../../releases/latest)
 
 點上面的連結，在最下面的「Assets」下載 `NeoDrive-v….zip`。
 
-![沙漠甩尾](images/2_desert_drift.jpg)
-
 | | |
 |---|---|
 | ![海岸公路](images/1_coast.jpg) | ![飄雪山路](images/3_snow.jpg) |
+| ![沙漠甩尾](images/2_desert_drift.jpg) | ![撞飛車模式](images/6_crash_fly.jpg) |
 | ![夜晚城市](images/4_city_night.jpg) | ![駕駛艙視角](images/5_cockpit.jpg) |
 
 ## 內容
@@ -19,6 +20,7 @@
 - 無限模式：賽道和天氣一段一段接下去，看時間內能開多遠
 - 四台車：跑車、超跑、鋼砲、吉普車，可以換顏色
 - 甩尾加速、氮氣、車流、電腦對手（簡單／普通／困難）
+- 撞飛車模式：在比賽設定開啟，撞到的車會翻滾、彈跳、飛出賽道
 - 車後和駕駛艙兩種視角
 - 撞車不會結束比賽，小朋友也能跑完
 
